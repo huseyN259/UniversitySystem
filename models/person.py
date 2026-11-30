@@ -4,5 +4,6 @@ class Person:
         self.surname = surname
         self._age = age
 
+
     def __str__(self):
-        return f"Name: {self.name}\nSurname: {self.surname}\nAge: {self._age}"
+        return f"\nName: {self.name}\nSurname: {self.surname}\nAge: {self._age}"
